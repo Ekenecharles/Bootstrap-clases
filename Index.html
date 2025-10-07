@@ -1,18 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Seting up bootstrap</title>
-    <!-- Bootstrap Css link -->
-    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seting up bootstrap</title>
+  <!-- Bootstrap Css link -->
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
 </head>
+
 <body>
-      <!-- Navbar Section-->
-      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <!-- Navbar Section-->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary fixed-top">
     <div class="container">
       <a class="navbar-brand" href="#">KeneModz205</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
@@ -31,63 +34,129 @@
           </li>
           <li class="nav-item dropdown">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Book Categories
+              Book Categories
             </a>
             <ul class="dropdown-menu">
               <li><a class="dropdown-item" href="#">Action</a></li>
               <li><a class="dropdown-item" href="#">Another action</a></li>
-              <li><hr class="dropdown-divider"></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
               <li><a class="dropdown-item" href="#">Something else here</a></li>
             </ul>
           </li>
 
         </ul>
         <form class="d-flex" role="search">
-          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
           <button class="btn btn-outline-success" type="submit">Search</button>
         </form>
       </div>
     </div>
   </nav>
 
-
-    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" style="width:100rem; height:20rem;">
-    <div class="carousel-inner">
-      <div class="carousel-item active">
-        <img src="img/5160068.jpg" class="d-block w-100" alt="...">
+  <!-- carousel -->
+  <div class="container-fluid">
+    <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="img/5160068.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="img/OIP (2).webp" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="img/8221667.png" class="d-block w-100" alt="...">
+        </div>
       </div>
-      <div class="carousel-item">
-        <img src="img/OIP (2).webp" class="d-block w-100" alt="...">
-      </div>
-      <div class="carousel-item">
-        <img src="img/8221667.png" class="d-block w-100" alt="...">
-      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Previous</span>
-    </button>
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="visually-hidden">Next</span>
-    </button>
   </div>
 
 
+  <!-- <div class="container">
 
-  <div class="card" style="width: 18rem;">
-  <img src="img/5160068.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Mk11</h5>
-    <p class="card-text">A Trilling 2 player Game, This is fun to play with a friend, sibling or Partners.</p>
-    <a href="Mk11.html" class="btn btn-primary">Go to game Page</a>
+  </div> -->
+
+  <!-- bootstrap grid system -->
+
+  <div class="container">
+    <div class="row mt-5">
+      <!-- col1 -->
+      <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-6 col-sm-12 mb-4 mb-sm-0">
+        <div class="card">
+          <img src="img/5160068.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <a href="" class="text-decoration-none text-dark">
+              <h5 class="card-title">Mk11</h5>
+              <p class="card-text">A Trilling 2 player Game, This is fun to play with a friend, sibling or Partners.</p>
+            </a>
+            <a href="Mk11.html" class="btn btn-primary mt-4">Add To Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- colum2 -->
+      <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-6 col-sm-12 mb-4 mb-sm-0">
+        <div class="card">
+          <img src="img/5160068.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <a href="" class="text-decoration-none text-dark">
+              <h5 class="card-title">Mk11</h5>
+              <p class="card-text">A Trilling 2 player Game, This is fun to play with a friend, sibling or Partners.</p>
+            </a>
+            <a href="Mk11.html" class="btn btn-primary mt-4">Add To Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- col3 -->
+      <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-6 col-sm-12 mb-4 mb-sm-0">
+        <div class="card">
+          <img src="img/5160068.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <a href="" class="text-decoration-none text-dark">
+              <h5 class="card-title">Mk11</h5>
+              <p class="card-text">A Trilling 2 player Game, This is fun to play with a friend, sibling or Partners.</p>
+            </a>
+            <a href="Mk11.html" class="btn btn-primary mt-4">Add To Cart</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- col1 -->
+      <div class="col-xxl-3 col-xl-3 col-lg-4 col-md-6 col-sm-12 mb-4 mb-sm-0">
+        <div class="card">
+          <img src="img/5160068.jpg" class="card-img-top" alt="...">
+          <div class="card-body">
+            <a href="" class="text-decoration-none text-dark">
+              <h5 class="card-title">Mk11</h5>
+              <p class="card-text">A Trilling 2 player Game, This is fun to play with a friend, sibling or Partners.</p>
+            </a>
+            <a href="Mk11.html" class="btn btn-primary mt-4">Add To Cart</a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
   </div>
-</div>
 
 
+ 
 
-     <!-- bootstrap script -->
-      <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+
+  <!-- bootstrap script -->
+  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
 </body>
-   
+
 </html>
