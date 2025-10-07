@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seting up bootstrap</title>
+  <!-- Bootstrap Css link -->
+  <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+</head>
+
+<body class="bg-light">
+  <!-- Navbar Section-->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary ">
+    <div class="container">
+      <a class="navbar-brand" href="#">KeneModz205</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Books</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Book Categories
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ******************************************************************************************************************* -->
+  <!-- FLEX -->
+  <!-- ******************************************************************************************************************* -->
+
+  <div class="container mb-5">
+    <div class="row">
+      <div class="d-flex p-2 bg-primary">I'm a flexbox container!</div>
+
+      <!-- Flex Row -->
+      <div class="d-flex flex-row">
+        <div class="p-2">Flex item 1</div>
+        <div class="p-2">Flex item 2</div>
+        <div class="p-2">Flex item 3</div>
+      </div>
+      <div class="d-flex flex-row-reverse">
+        <div class="p-2">Flex item 1 Flex Row Reverse</div>
+        <div class="p-2">Flex item 2 Flex Row Reverse</div>
+        <div class="p-2">Flex item 3 Flex Row Reverse</div>
+      </div>
+
+      <!-- Flex Column -->
+      <div class="d-flex flex-column mb-3">
+        <div class="p-2">Flex item 1</div>
+        <div class="p-2">Flex item 2</div>
+        <div class="p-2">Flex item 3</div>
+      </div>
+      <div class="d-flex flex-column-reverse">
+        <div class="p-2">Flex item 1</div>
+        <div class="p-2">Flex item 2</div>
+        <div class="p-2">Flex item 3</div>
+      </div>
+
+      <!-- Flex Alignmnent -->
+
+      <!-- D-Inline -->
+      <div>
+        <ul class="d-flex justify-content-start gap-4 list-unstyled p-2 bg-warning">
+          <li>Goats Justify start</li>
+          <li>Goats Justify start</li>
+          <li>Goats Justify start</li>
+          <li>Goats Justify start</li>
+        </ul>
+        <ul class="d-flex justify-content-end gap-4 list-unstyled p-2 bg-warning">
+          <li>Goats Justify end</li>
+          <li>Goats Justify end</li>
+          <li>Goats Justify end</li>
+          <li>Goats Justify end</li>
+        </ul>
+        <ul class="d-flex justify-content-center gap-4 list-unstyled p-2 bg-warning">
+          <li>Goats Justify center</li>
+          <li>Goats Justify center</li>
+          <li>Goats Justify center</li>
+          <li>Goats Justify center</li>
+        </ul>
+        <ul class="d-flex justify-content-around gap-4 list-unstyled p-2 bg-warning">
+          <li>Goats Justify around</li>
+          <li>Goats Justify around</li>
+          <li>Goats Justify around</li>
+          <li>Goats Justify around</li>
+        </ul>
+        <ul class="d-flex justify-content-evenly gap-4 list-unstyled p-2 bg-warning">
+          <li>Goats Justify evenly</li>
+          <li>Goats Justify evenly</li>
+          <li>Goats Justify evenly</li>
+          <li>Goats Justify evenly</li>
+        </ul>
+        <ul class="d-flex justify-content-between gap-4 list-unstyled p-2 bg-warning">
+          <li>Goats Justify Between</li>
+          <li>Goats Justify Between</li>
+          <li>Goats Justify Between</li>
+          <li>Goats Justify Between</li>
+        </ul>
+      </div>
+
+      <!-- Align items -->
+      <div class="row position-relative">
+        <div class="col-md-12 d-flex align-items-center border border-bottom-0 border-danger p-3 gap-4">
+
+          <div>
+            <img src="img/8221667.png" alt="Some random image" class="img-fluid rounded-circle"
+              style="height: 200px; width: 200px;">
+          </div>
+
+          <div>
+            <h2>Ekene Charles</h2>
+            <p>Web Developer</p>
+            <button class="btn btn-danger">Add Friend</button>
+          </div>
+
+        </div>
+
+        <div
+          class="col-md-4 d-flex align-items-center shadow-lg p-3 gap-4 z-0 position-absolute top-100 start-50 translate-middle border border-danger shadow-lg">
+          <div>
+            <h4>Massive Discount Sales</h4>
+            <h5>
+              <marquee behavior="" class="bg-danger text-white p-3" direction="start">Promo Coming soon!!!</marquee>
+            </h5>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt minus nihil nobis corporis quasi
+              quibusdam ex ut, quisquam expedita accusamus dolores nostrum consectetur illum odio at debitis blanditiis,
+              fugiat reprehenderit laboriosam placeat! Sit, maxime. Pariatur, repellat? Aliquid, nihil. Repellendus, ab.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="d-flex">
+        <div class="p-2 flex-grow-1">Flex item</div>
+        <div class="p-2">Flex item</div>
+        <div class="p-2">Third flex item</div>
+      </div>
+
+      <div class="d-flex">
+        <div class="p-2">Flex item</div>
+        <div class="p-2 flex-shrink-1">Flex item</div>
+      </div>
+
+
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- Float -->
+  <div class="container">
+
+    <div class="float-start">Float start on all viewport sizes</div><br>
+    <div class="float-end">Float end on all viewport sizes</div><br>
+    <div class="float-none">Don’t float on all viewport sizes</div>
+
+    <div class="float-sm-end">Float end on viewports sized SM (small) or wider</div><br>
+    <div class="float-md-end">Float end on viewports sized MD (medium) or wider</div><br>
+    <div class="float-lg-end">Float end on viewports sized LG (large) or wider</div><br>
+    <div class="float-xl-end">Float end on viewports sized XL (extra large) or wider</div><br>
+    <div class="float-xxl-end">Float end on viewports sized XXL (extra extra large) or wider</div><br>
+
+
+    <hr class="mt-5">
+
+
+  </div>
+
+  <!-- Position -->
+
+  <div class="container">
+    <div class="position-relative">
+      <!-- <div class=" position-absolute top-50 start-50 bg-danger text-white">top-0 start-0</div> -->
+      <!-- <div class="position-absolute top-0 end-0 bg-danger text-white">top-0 end-0 bg-danger</div>
+      <div class="position-absolute top-50 start-50 bg-danger text-white">top-50 start-50</div>
+      <div class="position-absolute bottom-50 end-50 bg-danger text-white">bottom-50 end-50.</div>
+      <div class="position-absolute bottom-0 start-0 bg-danger text-white">bottom-0 start-0</div>
+      <div class="position-absolute bottom-0 end-0 bg-danger text-white">bottom-0 end-0</div> -->
+    </div>
+
+    <hr class="my-5">
+
+    <button type="button" class="btn btn-primary position-relative">
+      Mails <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill text-bg-secondary">+99
+        <span class="visually-hidden">unread messages</span></span>
+    </button>
+
+    <div class="position-relative py-2 px-4 text-bg-secondary border border-secondary rounded-pill w-25">
+      Marker <svg width="1em" height="1em" viewBox="0 0 16 16"
+        class="position-absolute top-100 start-50 translate-middle mt-1" fill="var(--bs-secondary)"
+        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path
+          d="M7.247 11.14L2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z" />
+      </svg>
+    </div>
+
+
+    <button type="button" class="btn btn-primary position-relative">
+      Alerts <span
+        class="position-absolute top-0 start-100 translate-middle badge border border-light rounded-circle bg-danger p-2"><span
+          class="visually-hidden">unread messages</span></span>
+    </button>
+
+    <hr class="my-5">
+
+
+    <div class="position-relative m-4">
+      <div class="progress" role="progressbar" aria-label="Progress" aria-valuenow="50" aria-valuemin="0"
+        aria-valuemax="100" style="height: 1px;">
+        <div class="progress-bar" style="width: 50%"></div>
+      </div>
+      <button type="button" class="position-absolute top-0 start-0 translate-middle btn btn-sm btn-primary rounded-pill"
+        style="width: 2rem; height:2rem;">1</button>
+      <button type="button"
+        class="position-absolute top-0 start-50 translate-middle btn btn-sm btn-primary rounded-pill"
+        style="width: 2rem; height:2rem;">2</button>
+      <button type="button"
+        class="position-absolute top-0 start-100 translate-middle btn btn-sm btn-secondary rounded-pill"
+        style="width: 2rem; height:2rem;">3</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="row mx-5">
+
+      <div class="badge text-bg-primary text-wrap" style="width: 6rem;">
+        This text should wrap.
+      </div>
+
+      <div class="text-nowrap bg-body-secondary border" style="width: 8rem;">
+        This text should overflow the parent.
+      </div>
+
+      <p class="text-break">
+        mmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm</p>
+    </div>
+
+    <p class="text-lowercase">Lowercased text.</p>
+    <p class="text-uppercase">Uppercased text.</p>
+    <p class="text-capitalize">CapiTaliZed text.</p>
+
+    <p class="fs-1">.fs-1 text</p>
+    <p class="fs-2">.fs-2 text</p>
+    <p class="fs-3">.fs-3 text</p>
+    <p class="fs-4">.fs-4 text</p>
+    <p class="fs-5">.fs-5 text</p>
+    <p class="fs-6">.fs-6 text</p>
+
+    <p class="fw-bold">Bold text.</p>
+    <p class="fw-bolder">Bolder weight text (relative to the parent element).</p>
+    <p class="fw-semibold">Semibold weight text.</p>
+    <p class="fw-medium">Medium weight text.</p>
+    <p class="fw-normal">Normal weight text.</p>
+    <p class="fw-light">Light weight text.</p>
+    <p class="fw-lighter">Lighter weight text (relative to the parent element).</p>
+    <p class="fst-italic">Italic text.</p>
+    <p class="fst-normal">Text with normal font style</p>
+
+    <p class="lh-1">This is a long paragraph written to show how the line-height of an element is affected by our
+      utilities. Classes are applied to the element itself or sometimes the parent element. These classes can be
+      customized as needed with our utility API.</p>
+    <p class="lh-sm">This is a long paragraph written to show how the line-height of an element is affected by our
+      utilities. Classes are applied to the element itself or sometimes the parent element. These classes can be
+      customized as needed with our utility API.</p>
+    <p class="lh-base">This is a long paragraph written to show how the line-height of an element is affected by our
+      utilities. Classes are applied to the element itself or sometimes the parent element. These classes can be
+      customized as needed with our utility API.</p>
+    <p class="lh-lg">This is a long paragraph written to show how the line-height of an element is affected by our
+      utilities. Classes are applied to the element itself or sometimes the parent element. These classes can be
+      customized as needed with our utility API.</p>
+
+    <p class="font-monospace">This is in monospace</p>
+
+    <p class="text-body-secondary">
+      Secondary body text with a <a href="#" class="text-reset">reset link</a>.
+    </p>
+
+    <p class="text-decoration-underline">This text has a line underneath it.</p>
+    <p class="text-decoration-line-through">This text has a line going through it.</p>
+    <a href="#" class="text-decoration-none">This link has its text decoration removed</a>
+
+    <div class="visible">See Meee</div>
+    <div class="invisible">You cant see me</div>
+  </div>
+
+  <!-- ******************************************************************************************************************* -->
+  <!-- utilites -->
+  <!-- ******************************************************************************************************************* -->
+
+
+  <div class="container">
+    <div class="row">
+      <div class="p-3 mb-2 bg-primary text-white">.bg-primary</div>
+      <div class="p-3 mb-2 bg-primary-subtle text-primary-emphasis">.bg-primary-subtle</div>
+      <div class="p-3 mb-2 bg-secondary text-white">.bg-secondary</div>
+      <div class="p-3 mb-2 bg-secondary-subtle text-secondary-emphasis">.bg-secondary-subtle</div>
+      <div class="p-3 mb-2 bg-success text-white">.bg-success</div>
+      <div class="p-3 mb-2 bg-success-subtle text-success-emphasis">.bg-success-subtle</div>
+      <div class="p-3 mb-2 bg-danger text-white">.bg-danger</div>
+      <div class="p-3 mb-2 bg-danger-subtle text-danger-emphasis">.bg-danger-subtle</div>
+      <div class="p-3 mb-2 bg-warning text-dark">.bg-warning</div>
+      <div class="p-3 mb-2 bg-warning-subtle text-warning-emphasis">.bg-warning-subtle</div>
+      <div class="p-3 mb-2 bg-info text-dark">.bg-info</div>
+      <div class="p-3 mb-2 bg-info-subtle text-info-emphasis">.bg-info-subtle</div>
+      <div class="p-3 mb-2 bg-light text-dark">.bg-light</div>
+      <div class="p-3 mb-2 bg-light-subtle text-light-emphasis">.bg-light-subtle</div>
+      <div class="p-3 mb-2 bg-dark text-white">.bg-dark</div>
+      <div class="p-3 mb-2 bg-dark-subtle text-dark-emphasis">.bg-dark-subtle</div>
+      <div class="p-3 mb-2 bg-body-secondary">.bg-body-secondary</div>
+      <div class="p-3 mb-2 bg-body-tertiary">.bg-body-tertiary</div>
+      <div class="p-3 mb-2 bg-body text-body">.bg-body</div>
+      <div class="p-3 mb-2 bg-black text-white">.bg-black</div>
+      <div class="p-3 mb-2 bg-white text-dark">.bg-white</div>
+      <div class="p-3 mb-2 bg-transparent text-body">.bg-transparent</div>
+    </div>
+
+    <div class="row">
+      <div class="bg-success p-2 text-white">This is default success background</div>
+      <div class="bg-success p-2 text-white bg-opacity-75">This is 75% opacity success background</div>
+      <div class="bg-success p-2 text-dark bg-opacity-50">This is 50% opacity success background</div>
+      <div class="bg-success p-2 text-dark bg-opacity-25">This is 25% opacity success background</div>
+      <div class="bg-success p-2 text-dark bg-opacity-10">This is 10% opacity success background</div>
+    </div>
+
+    <div class="row">
+      <p class="text-primary">.text-primary</p>
+      <p class="text-primary-emphasis">.text-primary-emphasis</p>
+      <p class="text-secondary">.text-secondary</p>
+      <p class="text-secondary-emphasis">.text-secondary-emphasis</p>
+      <p class="text-success">.text-success</p>
+      <p class="text-success-emphasis">.text-success-emphasis</p>
+      <p class="text-danger">.text-danger</p>
+      <p class="text-danger-emphasis">.text-danger-emphasis</p>
+      <p class="text-warning bg-dark">.text-warning</p>
+      <p class="text-warning-emphasis">.text-warning-emphasis</p>
+      <p class="text-info bg-dark">.text-info</p>
+      <p class="text-info-emphasis">.text-info-emphasis</p>
+      <p class="text-light bg-dark">.text-light</p>
+      <p class="text-light-emphasis">.text-light-emphasis</p>
+      <p class="text-dark bg-white">.text-dark</p>
+      <p class="text-dark-emphasis">.text-dark-emphasis</p>
+
+      <p class="text-body">.text-body</p>
+      <p class="text-body-emphasis">.text-body-emphasis</p>
+      <p class="text-body-secondary">.text-body-secondary</p>
+      <p class="text-body-tertiary">.text-body-tertiary</p>
+
+      <p class="text-black bg-white">.text-black</p>
+      <p class="text-white bg-dark">.text-white</p>
+      <p class="text-black-50 bg-white">.text-black-50</p>
+      <p class="text-white-50 bg-dark">.text-white-50</p>
+    </div>
+  </div>
+
+  <!-- ******************************************************************************************************************* -->
+  <!-- vertical element(colums) -->
+  <!-- ******************************************************************************************************************* -->
+
+  <div class="container text-center mt-5 ">
+    <div class="row text-light align-items-star ">
+      <div class="col-md-4 bg-dark p-3">
+        <h2>First colum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod beatae nobis dolorum doloribus voluptatibus
+          reprehenderit rem veritatis delectus labore assumenda?</p>
+      </div>
+      <div class="col-md-4 bg-danger p-3">
+        <h2>Second colum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod beatae nobis dolorum doloribus voluptatibus
+          reprehenderit rem veritatis delectus labore assumenda?</p>
+      </div>
+      <div class="col-md-4 bg-success p-3">
+        <h2>Third colum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod beatae nobis dolorum doloribus voluptatibus
+          reprehenderit rem veritatis delectus labore assumenda?</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- vertical align start -->
+  <div class="container text-center mt-5 text-light">
+    <div class="row  align-items-start ">
+      <div class="col-md-4 bg-dark p-3">
+        <h2>First colum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod beatae nobis dolorum doloribus voluptatibus
+          reprehenderit rem veritatis delectus labore assumenda?</p>
+      </div>
+      <div class="col-md-4 bg-danger p-3">
+        <h2>Second colum</h2>
+        <p></p>
+      </div>
+      <div class="col-md-4 bg-success p-3">
+        <h2>Third colum</h2>
+        <p></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- vertical align center -->
+  <div class="container text-center mt-5 text-light">
+    <div class="row  align-items-center ">
+      <div class="col-md-4 bg-dark p-3">
+        <h2>First colum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod beatae nobis dolorum doloribus voluptatibus
+          reprehenderit rem veritatis delectus labore assumenda?</p>
+      </div>
+      <div class="col-md-4 bg-danger p-3">
+        <h2>Second colum</h2>
+        <p></p>
+      </div>
+      <div class="col-md-4 bg-success p-3">
+        <h2>Third colum</h2>
+        <p></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- vertical align end -->
+  <div class="container text-center mt-5 text-light">
+    <div class="row  align-items-end ">
+      <div class="col-md-4 bg-dark p-3">
+        <h2>First colum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod beatae nobis dolorum doloribus voluptatibus
+          reprehenderit rem veritatis delectus labore assumenda?</p>
+      </div>
+      <div class="col-md-4 bg-danger p-3">
+        <h2>Second colum</h2>
+        <p></p>
+      </div>
+      <div class="col-md-4 bg-success p-3">
+        <h2>Third colum</h2>
+        <p></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- change the alignment of each column individually with any of the responsive .align-self-* classes -->
+  <div class="container text-center mt-5 text-light">
+    <div class="row">
+      <div class="col-md-4 bg-dark p-3 align-self-start">
+        <h2>First colum</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod beatae nobis dolorum doloribus voluptatibus
+          reprehenderit rem veritatis delectus labore assumenda?</p>
+      </div>
+      <div class="col-md-4 bg-danger p-3 align-self-center">
+        <h2>Second colum</h2>
+        <p></p>
+      </div>
+      <div class="col-md-4 bg-success p-3 align-self-end">
+        <h2>Third colum</h2>
+        <p></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ******************************************************************************************************************* -->
+  <!--redirecting -->
+  <!-- ******************************************************************************************************************* -->
+  <hr>
+  <div class="container mt-5">
+    <div class="row">
+      <div class="col-md-7 order-2 order-sm-1">
+        <img src="img/8221667.png" alt="first img" class="img-fluid">
+      </div>
+      <div class="col-md-5 order-1 order-sm-2">
+        <h1>About me</h1>
+        <h6>CEO in the making</h6>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor at id hic maxime aspernatur quis rem dolorem
+          enim ut repudiandae!
+        </p>
+        <p>
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Accusamus blanditiis est iusto voluptas officiis!
+          Rerum, iure recusandae minima accusantium laudantium tenetur quibusdam voluptatibus dolor ut sed aliquam
+          praesentium corporis porro qui at? Iure voluptates dolores, earum excepturi vero delectus doloribus
+          dignissimos commodi consequuntur minima voluptas dicta cum repellendus a est atque nam veritatis consequatur
+          fuga inventore! Molestiae molestias cupiditate nostrum aut sequi ab delectus, officiis incidunt fugit quisquam
+          laboriosam mollitia itaque quaerat temporibus possimus laborum, beatae omnis qui impedit iure odio! Deleniti
+          debitis culpa, sapiente unde commodi obcaecati sed corporis tempore reiciendis exercitationem magnam ipsam
+          porro, veritatis voluptatem dolore aspernatur.
+        </p>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- typography -->
+
+
+  <div class="container">
+    <div class="row">
+      <h1>h1. Bootstrap heading</h1>
+      <h2>h2. Bootstrap heading</h2>
+      <h3>h3. Bootstrap heading</h3>
+      <h4>h4. Bootstrap heading</h4>
+      <h5>h5. Bootstrap heading</h5>
+      <h6>h6. Bootstrap heading</h6>
+    </div>
+
+    <div class="row">
+      <p class="h1">h1. Bootstrap heading</p>
+      <p class="h2">h2. Bootstrap heading</p>
+      <p class="h3">h3. Bootstrap heading</p>
+      <p class="h4">h4. Bootstrap heading</p>
+      <p class="h5">h5. Bootstrap heading</p>
+      <p class="h6">h6. Bootstrap heading</p>
+
+    </div>
+    <div class="row">
+      <h1 class="display-1">Display 1</h1>
+      <h1 class="display-2">Display 2</h1>
+      <h1 class="display-3">Display 3</h1>
+      <h1 class="display-4">Display 4</h1>
+      <h1 class="display-5">Display 5</h1>
+      <h1 class="display-6">Display 6</h1>
+    </div>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto inventore fugiat quia totam aperiam recusandae eos
+      pariatur nulla accusamus consectetur eum vel sapiente consequatur impedit, temporibus et tempore blanditiis,
+      expedita quod itaque, eligendi repellat! Est voluptatibus dolore quae fuga autem.
+    </p>
+
+    <p class="lead">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Non a omnis, maxime repellendus soluta facere, quaerat
+      tempora expedita rem fugiat voluptates deleniti numquam reprehenderit voluptatum accusantium magni! Molestias, eum
+      voluptatem ex ullam dolore, voluptatum impedit deserunt ducimus tenetur cum mollitia.
+    </p>
+
+    <p>You can use the mark tag to <mark>highlight</mark> text.</p>
+    <p><del>This line of text is meant to be treated as deleted text.</del></p>
+    <p><s>This line of text is meant to be treated as no longer accurate.</s></p>
+    <p><ins>This line of text is meant to be treated as an addition to the document.</ins></p>
+    <p><u>This line of text will render as underlined.</u></p>
+    <p><small>This line of text is meant to be treated as fine print.</small></p>
+    <p><strong>This line rendered as bold text.</strong></p>
+    <p><em>This line rendered as italicized text.</em></p>
+
+    <figure>
+      <blockquote class="blockquote">
+        <p>A well-known quote, contained in a blockquote element.</p>
+      </blockquote>
+      <figcaption class="blockquote-footer">
+        Someone famous in <cite title="Source Title">Source Title</cite>
+      </figcaption>
+    </figure>
+
+    <ul class="list-unstyled">
+      <li>This is a list.</li>
+      <li>It appears completely unstyled.</li>
+      <li>Structurally, it's still a list.</li>
+      <li>However, this style only applies to immediate child elements.</li>
+      <li>Nested lists:
+        <ul>
+          <li>are unaffected by this style</li>
+          <li>will still show a bullet</li>
+          <li>and have appropriate left margin</li>
+        </ul>
+      </li>
+      <li>This may still come in handy in some situations.</li>
+    </ul>
+    <hr>
+
+    <ul class="list-inline">
+      <li class="list-inline-item">This is a list item.</li>
+      <li class="list-inline-item">And another one.</li>
+      <li class="list-inline-item">But they're displayed inline.</li>
+    </ul>
+  </div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-3"><img src="img/5160068.jpg" alt="" class="rounded img-fluid"></div>
+      <div class="col-3"><img src="img/8221667.png" alt="" class="rounded img-fluid"></div>
+      <div class="col-3"><img src="img/8221667.png" alt="" class="rounded img-fluid"></div>
+    </div>
+  </div>
+
+
+
+
+
+
+  <!-- bootstrap script -->
+  <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+</body>
+
+</html>
