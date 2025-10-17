@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1 id="name"></h1>
+
+    <script>
+        //Types of Variables
+        var name = "Kenn"; // Global Scope
+        var name = "John"; // Redeclared
+        
+        const x = 5
+        var y = 10;
+        var sum = x + y;
+
+        {
+            let name = "Doe"; // Block Scope
+            document.getElementById("name").innerHTML = name; // Outputs "Doe"
+        }
+
+
+        //TYPE OF
+
+        const a = 8;
+        let b = "10";
+        var c = null;
+        var d = true;
+        let e = false;
+        let cars = ["Saab", "Volvo", "BMW"];
+        let person = {tName:"Rice", lastName:"Doe"};
+        let f;
+        let h = BigInt(1266666666666666666666666666666666666); // BigInt
+
+        alert(typeof f); // number
+
+        </script>
+    
+
+</body>
+</html>
